@@ -1,5 +1,5 @@
 # Multipurpose-Image-Viewer
 
 ## 仕様
- + キーによるページ遷移(*brach : Page-Transition-by-Key*)
+ + [キーによるページ遷移](https://github.com/alotcl1222/Multipurpose-Image-Viewer/wiki/%E4%BB%95%E6%A7%98-:-%E3%82%AD%E3%83%BC%E3%81%AB%E3%82%88%E3%82%8B%E3%83%9A%E3%83%BC%E3%82%B8%E9%81%B7%E7%A7%BB)(*brach : Page-Transition-by-Key*)
  + 読書時間の記録(*branch : Record-and-Estimate-StayTime*)
