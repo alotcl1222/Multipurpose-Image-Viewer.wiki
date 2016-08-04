@@ -5,3 +5,4 @@
  + 読書時間の記録(*branch : Record-and-Estimate-StayTime*)
  + [サムネイル表示](https://github.com/alotcl1222/Multipurpose-Image-Viewer/wiki/%E4%BB%95%E6%A7%98-:-%E3%82%B5%E3%83%A0%E3%83%8D%E3%82%A4%E3%83%AB%E8%A1%A8%E7%A4%BA)(*brach : Thumbnail-View *)
  + ログイン＆ログアウト(*branch : login-and-logout*)
+ + スクロールバーによる画像移動(*branch : test*)
