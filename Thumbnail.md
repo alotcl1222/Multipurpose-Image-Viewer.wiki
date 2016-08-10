@@ -15,12 +15,11 @@
 ### 画面  
 #### サムネイル表示ウィンドウ  
 ##### ウィンドウサイズ/位置
-> ドロップボックス上の「サムネイル1(メインウィンドウの配置)参照
-![Thumbnail1](https://github.com/alotcl1222/Multipurpose-Image-Viewer/wiki/images/サムネイル1(メインウィンドウの配置).png)
+![Thumbnail1](https://github.com/alotcl1222/Multipurpose-Image-Viewer/wiki/images/Thumbnail1.png)
 
 初期設定では、メインウィンドウ上の右側2/5に展開される。 (20160810修正)  
 後述の設定変更により、メインウィンドウの上下左右に変更可能。
-> 「サムネイル2(メインウィンドウ下)」参照
+![Thumbnail1](https://github.com/alotcl1222/Multipurpose-Image-Viewer/wiki/images/Thumbnail2.png)
 
 右(左)表示の場合はウィンドウの左(右)端、上(下)表示の場合はウィンドウの下(上)端をドラッグすることでサイズ変更可能。
 イメージとしてはEdgeのお気に入り表示みたいな感じ。  
@@ -28,7 +27,7 @@
 ウィンドウという名称ではないかもしれない。        
   
 ##### コントロール  
-> サムネイル3(コントロール配置)参照  
+![Thumbnail1](https://github.com/alotcl1222/Multipurpose-Image-Viewer/wiki/images/Thumbnail3.png)
 
 |コントロール名|概要|備考|
 |:---:|:---:|:---|
