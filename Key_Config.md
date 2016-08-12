@@ -1,4 +1,3 @@
 ## 仕様 : キーコンフィグ
-xmlで保存する。
-画面上で編集画面を表示  
+![](https://github.com/alotcl1222/Multipurpose-Image-Viewer/wiki/Key_Config/images/keyconfig.svg)
 
